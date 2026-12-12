@@ -492,7 +492,7 @@ const SERVERS = [
     env:[], inst:{t:"docs", v:"https://www.canva.dev/docs/apps/mcp-server/"} },
   { id:"magichour", n:"Magic Hour", cat:"design", tier:"freemium", badge:"official", tr:"http",
     repo:"magichourhq/magic-hour-mcp", url:"https://magichour.ai/mcp",
-    use:"Create and edit images, videos, GIFs and audio through 44 hosted media tools.",
+    use:"Create and edit images, videos, GIFs and audio through hosted media tools.",
     env:[], inst:{t:"http", v:"https://mcp.magichour.ai/"},
     sec:"Tool calls require Magic Hour authentication and may consume credits." },
   { id:"blender", n:"Blender", cat:"design", tier:"free", badge:"community", tr:"stdio",
