@@ -538,6 +538,11 @@ const SERVERS = [
     env:[], inst:{t:"docs", v:"https://www.home-assistant.io/integrations/mcp_server/"} },
 
   // ---------- Business & CRM ----------
+  { id:"tokportal", n:"TokPortal", cat:"biz", tier:"freemium", badge:"official", tr:"http",
+    repo:"tokportal/tokportal-mcp", url:"https://developers.tokportal.com/mcp",
+    use:"Schedule posts and track results on TikTok and Instagram accounts operated by human managers.",
+    env:[], inst:{t:"http", v:"https://app.tokportal.com/api/ext/mcp"},
+    sec:"Sign in to your TokPortal workspace with OAuth. Quotes are free. Managed accounts and additional video slots use workspace credits." },
   { id:"shopify", n:"Shopify Dev", cat:"biz", tier:"freemium", badge:"official", tr:"stdio",
     repo:null, url:"https://shopify.dev/docs/apps/build/devmcp",
     use:"Search Shopify docs and explore Admin GraphQL schema while building apps.",
