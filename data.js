@@ -536,6 +536,10 @@ const SERVERS = [
     repo:"home-assistant/core", url:"https://www.home-assistant.io/integrations/mcp_server/",
     use:"Control lights, sensors and automations in your smart home.",
     env:[], inst:{t:"docs", v:"https://www.home-assistant.io/integrations/mcp_server/"} },
+  { id:"health-vietnam", n:"Health Vietnam", cat:"know", tier:"free", badge:"official", tr:"http",
+    repo:"healthvietnam/healthvietnam.com", url:"https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp",
+    use:"Search 960+ evidence-based medical topics, look up lab biomarkers, and run WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, and clinical calculators for informational reference.",
+    env:[], inst:{t:"http", v:"https://healthvietnam.com/mcp"} },
 
   // ---------- Business & CRM ----------
   { id:"shopify", n:"Shopify Dev", cat:"biz", tier:"freemium", badge:"official", tr:"stdio",
