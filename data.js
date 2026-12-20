@@ -20,6 +20,8 @@ const CATS = {
 };
 
 const SERVERS = [
+  { id:"sealedin", n:"SealedIn MCP", cat:"ai", tier:"freemium", badge:"official", tr:"http", repo:"sealedin/sealedin.github.io", url:"https://sealedin.ai/mcp", use:"Discover models, prices and API documentation for a privacy-focused AI router without registration, including uncensored models and abliterated routes.", env:[], inst:{t:"http", v:"https://sealedin-mcp.vercel.app/mcp"}, sec:"Public discovery is free and read-only; prepaid inference is separate and opt-in through the local client. HTTPS MCP adapter does not independently verify gateway attestation." },
+
   // ---------- Reference servers (Anthropic) ----------
   { id:"filesystem", n:"Filesystem", cat:"util", tier:"free", badge:"reference", tr:"stdio",
     repo:"modelcontextprotocol/servers", url:"https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
