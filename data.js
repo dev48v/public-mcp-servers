@@ -559,6 +559,11 @@ const SERVERS = [
     repo:"confluentinc/mcp-confluent", url:"https://github.com/confluentinc/mcp-confluent",
     use:"Manage Kafka topics, connectors and Flink SQL on Confluent Cloud.",
     env:[], inst:{t:"docs", v:"https://github.com/confluentinc/mcp-confluent"} },
+  { id:"whichprogram", n:"whichprogram", cat:"biz", tier:"free", badge:"official", tr:"http",
+    repo:"blogmojo/whichprogram-connectors", url:"https://www.whichprogram.com/mcp/help",
+    use:"Find affiliate programs by country and compare commissions, payout conditions and cookie windows for up to four offers.",
+    env:[], inst:{t:"http", v:"https://www.whichprogram.com/mcp"} },
+
   { id:"notfair", n:"NotFair", cat:"biz", tier:"freemium", badge:"community", tr:"stdio",
     repo:"nowork-studio/NotFair", url:"https://github.com/nowork-studio/NotFair",
     use:"Open-source Claude Code skills for SEO, GEO/AEO and paid ads that bundle four MCP servers — Google Search Console, Google Analytics (GA4), Google Ads and Meta Ads — for live account data.",
