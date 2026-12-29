@@ -563,5 +563,6 @@ const SERVERS = [
     repo:"nowork-studio/NotFair", url:"https://github.com/nowork-studio/NotFair",
     use:"Open-source Claude Code skills for SEO, GEO/AEO and paid ads that bundle four MCP servers — Google Search Console, Google Analytics (GA4), Google Ads and Meta Ads — for live account data.",
     env:["GOOGLE_ADS_CREDENTIALS","META_ADS_CREDENTIALS","GSC_CREDENTIALS","GA4_CREDENTIALS"], inst:{t:"docs", v:"https://github.com/nowork-studio/NotFair"},
-    sec:"Connects to Google and Meta ad/analytics accounts via OAuth — scope credentials to only the accounts you want the agent to touch." }
+    sec:"Connects to Google and Meta ad/analytics accounts via OAuth — scope credentials to only the accounts you want the agent to touch." },
+  {"id": "leadsets", "n": "Leadsets", "cat": "biz", "tier": "freemium", "badge": "official", "tr": "http", "repo": "leadsets/leadsets-mcp", "url": "https://github.com/leadsets/leadsets-mcp", "use": "Search B2B people and companies, enrich contacts, and verify work emails.", "env": ["LEADSETS_KEY"], "inst": {"t": "http", "v": "https://mcp.leadsets.ai"}, "sec": "Uses a Leadsets API key or OAuth; keep API credentials private."}
 ];
