@@ -239,6 +239,11 @@ const SERVERS = [
     env:[], inst:{t:"docker", v:"hashicorp/terraform-mcp-server"} },
 
   // ---------- Search & Scraping ----------
+  { id:"altworthy", n:"Altworthy", cat:"search", tier:"free", badge:"official", tr:"http",
+    repo:"robertkeus/altworthy-mcp", url:"https://altworthy.com/agents",
+    use:"Find alternatives to Big Tech apps and compare ownership, pricing and licensing with dated sources.",
+    env:[], inst:{t:"http", v:"https://altworthy.com/mcp"},
+    sec:"Lookups need no key. Submitting a product, suggesting a correction and checking submission status require OAuth." },
   { id:"brave", n:"Brave Search", cat:"search", tier:"freemium", badge:"official", tr:"stdio",
     repo:"brave/brave-search-mcp-server", url:"https://github.com/brave/brave-search-mcp-server",
     use:"Web, news, image and video search with a generous free API tier.",
