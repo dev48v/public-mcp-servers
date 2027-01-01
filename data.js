@@ -239,6 +239,11 @@ const SERVERS = [
     env:[], inst:{t:"docker", v:"hashicorp/terraform-mcp-server"} },
 
   // ---------- Search & Scraping ----------
+  { id:"thejobsapi", n:"The Jobs API", cat:"search", tier:"freemium", badge:"official", tr:"http",
+    repo:"thejobsapi/mcp-server", url:"https://thejobsapi.com/docs/mcp",
+    use:"Search job postings by title, city and country, read the employer’s requirements and open the application link.",
+    env:[], inst:{t:"http", v:"https://thejobsapi.com/mcp/oauth"},
+    sec:"Sign in with OAuth and select an active key. Calls use your trial or paid plan. The docs include a separate keyless US demo." },
   { id:"brave", n:"Brave Search", cat:"search", tier:"freemium", badge:"official", tr:"stdio",
     repo:"brave/brave-search-mcp-server", url:"https://github.com/brave/brave-search-mcp-server",
     use:"Web, news, image and video search with a generous free API tier.",
